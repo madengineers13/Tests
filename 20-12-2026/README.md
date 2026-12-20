@@ -52,7 +52,7 @@ DD-MM-YYYY
    * **Part B:** Build as a normal script or notebook in Python (or equivalent).
 
 5. **Commit & Push**
-   Stage, commit, and push your solution and required output files (`tokens.txt`, `gym_health_data.csv`, saved plots/results) to your forked repository. Keep **`.key`** in `.gitignore` and **do not push `.key`**.
+   Stage, commit, and push your solution and required output files (`encrypted.txt`, `gym_health_data.csv`, saved plots/results) to your forked repository. Keep **`.key`** in `.gitignore` and **do not push `.key`**.
 
    ```bash
    git add Your_Name
